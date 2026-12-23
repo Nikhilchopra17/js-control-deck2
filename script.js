@@ -26,7 +26,7 @@ const projects = [
     desc: "Text-to-speech tool powered by the browser's native Web Speech API.",
     tags: ["Web Speech API"],
     path: "projects/speech-synthesis/index.html",
-    openInTabOnly: true
+    openInTabOnly: false
   },
   {
     id: "flex-gallery",
@@ -42,7 +42,7 @@ const projects = [
     desc: "Keyboard-triggered drum machine with real-time sound playback.",
     tags: ["Audio API", "Keyboard Events"],
     path: "projects/drum-kit/index.html",
-    openInTabOnly: true
+    openInTabOnly: false
   },
   {
     id: "theme-switcher",
